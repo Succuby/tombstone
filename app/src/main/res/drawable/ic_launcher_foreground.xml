@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Orb glow -->
+    <path android:pathData="M54,37m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="37" android:gradientRadius="16">
+                <item android:offset="0" android:color="#663DFF74" />
+                <item android:offset="1" android:color="#003DFF74" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Stone: tombstone body, cross and orb setting as one piece -->
+    <path android:pathData="M36,84 L36,62 C36,55 44,51 51,50.5 L51,40 L42,40 A3,3 0 0,1 42,34 L51,34 L51,26 A3,3 0 0,1 57,26 L57,34 L66,34 A3,3 0 0,1 66,40 L57,40 L57,50.5 C64,51 72,55 72,62 L72,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="72" android:startY="22" android:endX="36" android:endY="84">
+                <item android:offset="0" android:color="#FF8A8D90" />
+                <item android:offset="0.5" android:color="#FF55575A" />
+                <item android:offset="1" android:color="#FF26272A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FF55575A" android:pathData="M54,37m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path android:fillColor="#FF060606" android:pathData="M54,37m-6.3,0a6.3,6.3 0,1 1,12.6 0a6.3,6.3 0,1 1,-12.6 0" />
+    <path android:pathData="M54,37m-5.2,0a5.2,5.2 0,1 1,10.4 0a5.2,5.2 0,1 1,-10.4 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="52.5" android:centerY="35.3" android:gradientRadius="6.5">
+                <item android:offset="0" android:color="#FFEAFFF0" />
+                <item android:offset="0.4" android:color="#FF3DFF74" />
+                <item android:offset="1" android:color="#FF05361A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Engraved lines -->
+    <path android:fillColor="#FF1A1B1D" android:pathData="M44,64h20v1.2h-20z M46,69h16v1.2h-16z M44,74h20v1.2h-20z" />
+</vector>
